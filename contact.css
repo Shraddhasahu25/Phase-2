@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:white;
+    font-family:Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    color:#333;
+}
+
+h1{font-size:36px;}
+h2{font-size:30px;}
+h3{font-size:26px;}
+p{font-size:18px;}
+
+.heading{
+    background:rgb(226,171,178);
+    text-align:center;
+    padding:18px;
+    border:2px solid #c98b94;
+}
+
+.nav{
+    background:black;
+    padding:10px;
+    margin:10px 0;
+    border:2px solid black;
+}
+
+.nav ul{
+    display:flex;
+    justify-content:space-around;
+    list-style:none;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav a:hover{text-decoration:underline;}
+.nav a:active{color:yellow;}
+
+.contactdetails{
+    padding:20px;
+    border:2px solid #bbb;
+    margin:10px;
+}
+
+.contactdetails h3{
+    background:#c5c6b4;
+    padding:12px;
+    text-align:center;
+    border:2px solid black;
+}
+
+.contactdetails h2{
+    color:#0066cc;
+    margin-top:15px;
+}
+
+.contactdetails p{
+    margin:8px 0;
+}
+
+.contactdetails a{
+    color:rgb(195,159,106);
+    text-decoration:none;
+}
+
+.contactdetails a:hover{color:blue;}
+.contactdetails a:visited{color:purple;}
+
+.follow{
+    padding:20px;
+    margin:10px;
+    border:2px solid #bbb;
+}
+
+.follow ol{
+    list-style:none;
+}
+
+.follow a{
+    color:#a24506;
+    text-decoration:none;
+}
+
+.follow a:hover{color:blue;}
+
+@media(max-width:600px){
+
+    .nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    h1{font-size:28px;}
+    h2{font-size:24px;}
+}

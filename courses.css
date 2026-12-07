@@ -1,0 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:white;
+    font-family:Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    color:#333;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+    padding:10px;
+}
+
+.heading{
+    grid-column:1/-1;
+    background:rgb(226,171,178);
+    text-align:center;
+    padding:18px;
+    border:2px solid #c98b94;
+}
+
+.nav{
+    grid-column:1/-1;
+    background:black;
+    padding:10px;
+    border:2px solid black;
+}
+
+.nav ul{
+    display:flex;
+    justify-content:space-around;
+    list-style:none;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav a:hover{text-decoration:underline;}
+
+.Sop,.Sob{
+    background:#cec3c5;
+    border:2px solid black;
+    border-radius:10px;
+    padding:15px;
+    transition:.3s;
+}
+
+.Sop:hover,.Sob:hover{
+    transform:translateY(-5px);
+}
+
+.Sop h2,.Sob h2{
+    background:#9fd1d1;
+    text-align:center;
+    padding:10px;
+    border:1px solid black;
+    margin-bottom:10px;
+}
+
+.Sop p,.Sob p{
+    font-size:18px;
+}
+
+.Sop ol li,.Sob ol li{
+    list-style:none;
+    line-height:30px;
+}
+
+.Sop a,.Sob a{
+    color:blue;
+    text-decoration:none;
+}
+
+.Sop a:hover{text-decoration:underline;}
+.Sob a:hover{text-decoration:underline;}
+
+@media(max-width:600px){
+
+    body{
+        grid-template-columns:1fr;
+    }
+
+    .nav ul{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .Sop,.Sob{
+        width:100%;
+    }
+} 
